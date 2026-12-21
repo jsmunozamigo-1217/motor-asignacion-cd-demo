@@ -1,0 +1,305 @@
+{
+  "esquema": "1.0",
+  "ejecuciones": [
+    {
+      "id_ejecucion": "401533db-e9e2-4528-9c0d-be304103f0d6",
+      "generado": "2026-12-21T09:17:00-03:00",
+      "hora_referencia": "2026-12-21T09:17:00",
+      "archivo": "ejecuciones/2026/12/21/20261221_091700_401533db-e9e2-4528-9c0d-be304103f0d6.json",
+      "ordenes_asignadas": 62,
+      "ordenes_elegibles": 71,
+      "ocupacion_promedio_pct": 89.0,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "3a83d120-a684-4158-9a88-bb24f0fc8e57",
+      "generado": "2026-12-21T08:17:00-03:00",
+      "hora_referencia": "2026-12-21T08:17:00",
+      "archivo": "ejecuciones/2026/12/21/20261221_081700_3a83d120-a684-4158-9a88-bb24f0fc8e57.json",
+      "ordenes_asignadas": 62,
+      "ordenes_elegibles": 74,
+      "ocupacion_promedio_pct": 82.0,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "ad90b3e5-c7f5-42c6-8f17-d4d1ef6e11e0",
+      "generado": "2026-12-21T07:17:00-03:00",
+      "hora_referencia": "2026-12-21T07:17:00",
+      "archivo": "ejecuciones/2026/12/21/20261221_071700_ad90b3e5-c7f5-42c6-8f17-d4d1ef6e11e0.json",
+      "ordenes_asignadas": 61,
+      "ordenes_elegibles": 73,
+      "ocupacion_promedio_pct": 80.3,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "b76e730d-7b64-4ffc-a835-ddecdd1dd536",
+      "generado": "2026-12-21T06:17:00-03:00",
+      "hora_referencia": "2026-12-21T06:17:00",
+      "archivo": "ejecuciones/2026/12/21/20261221_061700_b76e730d-7b64-4ffc-a835-ddecdd1dd536.json",
+      "ordenes_asignadas": 59,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 77.0,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "5909ccba-056f-49ac-b955-1fb3feff6433",
+      "generado": "2026-12-21T05:17:00-03:00",
+      "hora_referencia": "2026-12-21T05:17:00",
+      "archivo": "ejecuciones/2026/12/21/20261221_051700_5909ccba-056f-49ac-b955-1fb3feff6433.json",
+      "ordenes_asignadas": 64,
+      "ordenes_elegibles": 72,
+      "ocupacion_promedio_pct": 79.3,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "1228c95f-4d34-4226-b423-987c3424ba0e",
+      "generado": "2026-12-21T04:17:00-03:00",
+      "hora_referencia": "2026-12-21T04:17:00",
+      "archivo": "ejecuciones/2026/12/21/20261221_041700_1228c95f-4d34-4226-b423-987c3424ba0e.json",
+      "ordenes_asignadas": 60,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 77.2,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "c36659a8-e639-4992-bbbf-d4cc73a01fd7",
+      "generado": "2026-12-15T13:07:00-03:00",
+      "hora_referencia": "2026-12-15T13:07:00",
+      "archivo": "ejecuciones/2026/12/15/20261215_130700_c36659a8-e639-4992-bbbf-d4cc73a01fd7.json",
+      "ordenes_asignadas": 57,
+      "ordenes_elegibles": 66,
+      "ocupacion_promedio_pct": 68.8,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "e4bd08c0-85e0-4d5e-b9c3-04566caf09a9",
+      "generado": "2026-12-12T12:07:00-03:00",
+      "hora_referencia": "2026-12-12T12:07:00",
+      "archivo": "ejecuciones/2026/12/12/20261212_120700_e4bd08c0-85e0-4d5e-b9c3-04566caf09a9.json",
+      "ordenes_asignadas": 66,
+      "ordenes_elegibles": 73,
+      "ocupacion_promedio_pct": 93.8,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "2916c26d-263b-4486-927f-4fa83cf052df",
+      "generado": "2026-12-08T11:07:00-03:00",
+      "hora_referencia": "2026-12-08T11:07:00",
+      "archivo": "ejecuciones/2026/12/08/20261208_110700_2916c26d-263b-4486-927f-4fa83cf052df.json",
+      "ordenes_asignadas": 64,
+      "ordenes_elegibles": 72,
+      "ocupacion_promedio_pct": 84.4,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "0983f8d7-a6c6-4d85-a27f-01c6cf970991",
+      "generado": "2026-12-04T10:07:00-03:00",
+      "hora_referencia": "2026-12-04T10:07:00",
+      "archivo": "ejecuciones/2026/12/04/20261204_100700_0983f8d7-a6c6-4d85-a27f-01c6cf970991.json",
+      "ordenes_asignadas": 56,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 70.4,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "97ba3871-c26b-4704-a8e1-bd022242773a",
+      "generado": "2026-12-01T09:07:00-03:00",
+      "hora_referencia": "2026-12-01T09:07:00",
+      "archivo": "ejecuciones/2026/12/01/20261201_090700_97ba3871-c26b-4704-a8e1-bd022242773a.json",
+      "ordenes_asignadas": 61,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 73.7,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "9014fa56-7b3f-4d5c-9b51-e24f056e3263",
+      "generado": "2026-11-27T08:07:00-03:00",
+      "hora_referencia": "2026-11-27T08:07:00",
+      "archivo": "ejecuciones/2026/11/27/20261127_080700_9014fa56-7b3f-4d5c-9b51-e24f056e3263.json",
+      "ordenes_asignadas": 63,
+      "ordenes_elegibles": 70,
+      "ocupacion_promedio_pct": 89.4,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "bcf04301-7eb0-4e61-8c34-7ef5b503d9db",
+      "generado": "2026-11-23T16:07:00-03:00",
+      "hora_referencia": "2026-11-23T16:07:00",
+      "archivo": "ejecuciones/2026/11/23/20261123_160700_bcf04301-7eb0-4e61-8c34-7ef5b503d9db.json",
+      "ordenes_asignadas": 62,
+      "ordenes_elegibles": 70,
+      "ocupacion_promedio_pct": 77.8,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "07b15bd9-0ece-44cc-af86-2b55a9c085b8",
+      "generado": "2026-11-20T15:07:00-03:00",
+      "hora_referencia": "2026-11-20T15:07:00",
+      "archivo": "ejecuciones/2026/11/20/20261120_150700_07b15bd9-0ece-44cc-af86-2b55a9c085b8.json",
+      "ordenes_asignadas": 69,
+      "ordenes_elegibles": 73,
+      "ocupacion_promedio_pct": 81.5,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "3b90e918-3af3-41a1-8f66-547d146e6a51",
+      "generado": "2026-11-16T14:07:00-03:00",
+      "hora_referencia": "2026-11-16T14:07:00",
+      "archivo": "ejecuciones/2026/11/16/20261116_140700_3b90e918-3af3-41a1-8f66-547d146e6a51.json",
+      "ordenes_asignadas": 62,
+      "ordenes_elegibles": 72,
+      "ocupacion_promedio_pct": 84.0,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "c5650b15-ec06-4eba-a8ca-1092f74e39be",
+      "generado": "2026-11-12T13:07:00-03:00",
+      "hora_referencia": "2026-11-12T13:07:00",
+      "archivo": "ejecuciones/2026/11/12/20261112_130700_c5650b15-ec06-4eba-a8ca-1092f74e39be.json",
+      "ordenes_asignadas": 62,
+      "ordenes_elegibles": 68,
+      "ocupacion_promedio_pct": 81.3,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "af05848d-e569-422d-bd40-f551ed817cbd",
+      "generado": "2026-11-09T12:07:00-03:00",
+      "hora_referencia": "2026-11-09T12:07:00",
+      "archivo": "ejecuciones/2026/11/09/20261109_120700_af05848d-e569-422d-bd40-f551ed817cbd.json",
+      "ordenes_asignadas": 56,
+      "ordenes_elegibles": 68,
+      "ocupacion_promedio_pct": 71.5,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "17747867-8b58-47e0-a918-631fc9812166",
+      "generado": "2026-11-05T11:07:00-03:00",
+      "hora_referencia": "2026-11-05T11:07:00",
+      "archivo": "ejecuciones/2026/11/05/20261105_110700_17747867-8b58-47e0-a918-631fc9812166.json",
+      "ordenes_asignadas": 66,
+      "ordenes_elegibles": 72,
+      "ocupacion_promedio_pct": 79.5,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "3d41d1e6-813a-4d0c-998c-9580bc161812",
+      "generado": "2026-11-01T10:07:00-03:00",
+      "hora_referencia": "2026-11-01T10:07:00",
+      "archivo": "ejecuciones/2026/11/01/20261101_100700_3d41d1e6-813a-4d0c-998c-9580bc161812.json",
+      "ordenes_asignadas": 62,
+      "ordenes_elegibles": 70,
+      "ocupacion_promedio_pct": 84.7,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "17dd3807-a8ba-40f2-b9bc-841a7a7ecbf1",
+      "generado": "2026-10-29T09:07:00-03:00",
+      "hora_referencia": "2026-10-29T09:07:00",
+      "archivo": "ejecuciones/2026/10/29/20261029_090700_17dd3807-a8ba-40f2-b9bc-841a7a7ecbf1.json",
+      "ordenes_asignadas": 59,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 80.8,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "de2ceef2-fff5-44ad-9a61-972b24b99b09",
+      "generado": "2026-10-25T08:07:00-03:00",
+      "hora_referencia": "2026-10-25T08:07:00",
+      "archivo": "ejecuciones/2026/10/25/20261025_080700_de2ceef2-fff5-44ad-9a61-972b24b99b09.json",
+      "ordenes_asignadas": 55,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 79.2,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "8001846f-3d5e-4f6a-9914-bd71813aa12f",
+      "generado": "2026-10-21T16:07:00-03:00",
+      "hora_referencia": "2026-10-21T16:07:00",
+      "archivo": "ejecuciones/2026/10/21/20261021_160700_8001846f-3d5e-4f6a-9914-bd71813aa12f.json",
+      "ordenes_asignadas": 57,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 84.8,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "a947bf3d-43d3-45f9-b798-fb00a843a6e1",
+      "generado": "2026-10-18T15:07:00-03:00",
+      "hora_referencia": "2026-10-18T15:07:00",
+      "archivo": "ejecuciones/2026/10/18/20261018_150700_a947bf3d-43d3-45f9-b798-fb00a843a6e1.json",
+      "ordenes_asignadas": 63,
+      "ordenes_elegibles": 68,
+      "ocupacion_promedio_pct": 81.8,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "4cd61bd8-d71f-4fda-85e1-08a148d79f86",
+      "generado": "2026-10-14T14:07:00-03:00",
+      "hora_referencia": "2026-10-14T14:07:00",
+      "archivo": "ejecuciones/2026/10/14/20261014_140700_4cd61bd8-d71f-4fda-85e1-08a148d79f86.json",
+      "ordenes_asignadas": 63,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 79.1,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "b2ae0cec-827f-4cf4-8094-3636a812741f",
+      "generado": "2026-10-10T13:07:00-03:00",
+      "hora_referencia": "2026-10-10T13:07:00",
+      "archivo": "ejecuciones/2026/10/10/20261010_130700_b2ae0cec-827f-4cf4-8094-3636a812741f.json",
+      "ordenes_asignadas": 60,
+      "ordenes_elegibles": 69,
+      "ocupacion_promedio_pct": 79.7,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "60cf93d7-8770-427b-9579-a66d00c0b64f",
+      "generado": "2026-10-07T12:07:00-03:00",
+      "hora_referencia": "2026-10-07T12:07:00",
+      "archivo": "ejecuciones/2026/10/07/20261007_120700_60cf93d7-8770-427b-9579-a66d00c0b64f.json",
+      "ordenes_asignadas": 58,
+      "ordenes_elegibles": 71,
+      "ocupacion_promedio_pct": 73.9,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "e19129a7-0ccc-4a97-9b86-d6140c645800",
+      "generado": "2026-10-03T11:07:00-03:00",
+      "hora_referencia": "2026-10-03T11:07:00",
+      "archivo": "ejecuciones/2026/10/03/20261003_110700_e19129a7-0ccc-4a97-9b86-d6140c645800.json",
+      "ordenes_asignadas": 57,
+      "ordenes_elegibles": 67,
+      "ocupacion_promedio_pct": 74.0,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "9dda53a7-e928-49d0-a528-7c051c1b3140",
+      "generado": "2026-09-29T10:07:00-03:00",
+      "hora_referencia": "2026-09-29T10:07:00",
+      "archivo": "ejecuciones/2026/09/29/20260929_100700_9dda53a7-e928-49d0-a528-7c051c1b3140.json",
+      "ordenes_asignadas": 59,
+      "ordenes_elegibles": 68,
+      "ocupacion_promedio_pct": 78.8,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "2c283b5f-6dc3-4d1d-a544-a557c6f630d4",
+      "generado": "2026-09-26T09:07:00-03:00",
+      "hora_referencia": "2026-09-26T09:07:00",
+      "archivo": "ejecuciones/2026/09/26/20260926_090700_2c283b5f-6dc3-4d1d-a544-a557c6f630d4.json",
+      "ordenes_asignadas": 58,
+      "ordenes_elegibles": 71,
+      "ocupacion_promedio_pct": 76.1,
+      "alertas": 2
+    },
+    {
+      "id_ejecucion": "9190cfe8-b5ea-4bd5-9b49-480bc9c90519",
+      "generado": "2026-09-22T08:07:00-03:00",
+      "hora_referencia": "2026-09-22T08:07:00",
+      "archivo": "ejecuciones/2026/09/22/20260922_080700_9190cfe8-b5ea-4bd5-9b49-480bc9c90519.json",
+      "ordenes_asignadas": 62,
+      "ordenes_elegibles": 72,
+      "ocupacion_promedio_pct": 80.5,
+      "alertas": 2
+    }
+  ]
+}

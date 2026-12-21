@@ -1,0 +1,73 @@
+{
+  "esquema": "1.0",
+  "generado": "2026-12-21T10:17:13.307360-03:00",
+  "tolerancia_pct": 20.0,
+  "archivo_confirmadas": "tareas_confirmadas_demo.csv",
+  "huella_confirmadas": "8206880ce97956e0a876dc217a7c9d0d9c9387063ae9e1709947c29b97e91867",
+  "resumen": {
+    "ordenes": 1825,
+    "completas": 1565,
+    "parciales": 55,
+    "pendientes": 205,
+    "minutos_estimados_completas": 25925.45,
+    "minutos_reales_completas": 28308.7,
+    "error_medio_minutos": 2.14,
+    "sesgo_minutos": 1.52,
+    "dentro_tolerancia_pct": 76.55,
+    "respeto_asignacion_pct": 95.43
+  },
+  "meses": [
+    {
+      "ordenes": 672,
+      "completas": 412,
+      "parciales": 55,
+      "pendientes": 205,
+      "minutos_estimados_completas": 6784.57,
+      "minutos_reales_completas": 7436.31,
+      "error_medio_minutos": 2.13,
+      "sesgo_minutos": 1.58,
+      "dentro_tolerancia_pct": 75.97,
+      "respeto_asignacion_pct": 96.36,
+      "mes": "2026-12"
+    },
+    {
+      "ordenes": 502,
+      "completas": 502,
+      "parciales": 0,
+      "pendientes": 0,
+      "minutos_estimados_completas": 8240.19,
+      "minutos_reales_completas": 8999.75,
+      "error_medio_minutos": 2.15,
+      "sesgo_minutos": 1.51,
+      "dentro_tolerancia_pct": 76.1,
+      "respeto_asignacion_pct": 95.62,
+      "mes": "2026-11"
+    },
+    {
+      "ordenes": 472,
+      "completas": 472,
+      "parciales": 0,
+      "pendientes": 0,
+      "minutos_estimados_completas": 7922.68,
+      "minutos_reales_completas": 8648.14,
+      "error_medio_minutos": 2.14,
+      "sesgo_minutos": 1.54,
+      "dentro_tolerancia_pct": 77.33,
+      "respeto_asignacion_pct": 94.7,
+      "mes": "2026-10"
+    },
+    {
+      "ordenes": 179,
+      "completas": 179,
+      "parciales": 0,
+      "pendientes": 0,
+      "minutos_estimados_completas": 2978.01,
+      "minutos_reales_completas": 3224.5,
+      "error_medio_minutos": 2.14,
+      "sesgo_minutos": 1.38,
+      "dentro_tolerancia_pct": 77.09,
+      "respeto_asignacion_pct": 94.41,
+      "mes": "2026-09"
+    }
+  ]
+}
